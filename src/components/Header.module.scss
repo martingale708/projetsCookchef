@@ -1,4 +1,9 @@
-.Header{
-padding: 10px 20px;
-background: red;
+.header {
+  padding: 10px 20px;
+  background-color: white;
+  box-shadow: var(--box-shadow-nav);
+  color: var(--primary);
+  img {
+    width: 130px;
+  }
 }
