@@ -1,0 +1,16 @@
+@use "./variables";
+@use "./bases";
+@use "./flex";
+@use "./utils";
+@use "./debug";
+@use "./themes";
+:root {
+  font-family: "Montserrat", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
